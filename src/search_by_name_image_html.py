@@ -11,8 +11,8 @@ from ollama import embeddings
 # -----------------------------
 # Paths and constants
 # -----------------------------
-CSV_PATH = "/users/farahbas/scratch/project_2017020/farahbas/scripts/model.csv"  # Path to your model CSV
-HTML_OUT = "/users/farahbas/scratch/project_2017020/farahbas/scripts/results.html"  # Output HTML file
+CSV_PATH = "/results/model.csv"  # Path to your model CSV
+HTML_OUT = "/results/results.html"  # Output HTML file
 
 # -----------------------------
 # Ollama embedding model
